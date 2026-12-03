@@ -1,0 +1,1 @@
+streamlit>=1.32\npsutil>=5.9\npandas>=2.0\n
